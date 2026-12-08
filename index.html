@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LiveSearch — Search Shows</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <h1 class="title">Movie & Show <span>LiveSearch</span></h1>
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchInput"
+            class="search-input"
+            placeholder="Start typing a title (e.g., Breaking Bad, Avatar)..."
+            autocomplete="off"
+          />
+          <button id="clearBtn" class="clear-btn hidden" aria-label="Clear">
+            &times;
+          </button>
+        </div>
+        <div id="statusMessage" class="status-message"></div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div id="loader" class="loader hidden"></div>
+      <section id="resultsGrid" class="results-grid"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
